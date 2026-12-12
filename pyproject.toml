@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reachnet"
+version = "1.0.0"
+description = "ReachNet: efficient and scalable influence maximization through structure-preserving message passing"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "numba>=0.58"]
+
+[project.optional-dependencies]
+learn = ["torch>=2.0"]
+experiments = ["torch>=2.0", "pandas>=2.0", "matplotlib>=3.7", "networkx>=3.0"]
+
+[tool.setuptools]
+package-dir = { "" = "reachnet" }
+packages = ["rn"]
